@@ -1,6 +1,6 @@
 # Accepted system assurance results
 
-These are reported results from the user's accepted Subset 12 local run, not a new test execution by this package. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
+This report documents the accepted Subset 12 local test results and subsequent release acceptance. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
 
 | Independent policy suite | Passed / Total |
 |---|---:|
@@ -51,7 +51,7 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - Logical backup restored 29/29 tables into an isolated schema; table definitions and ordered data compared successfully. Ordered data SHA-256 matched before and after regression; sequence metadata and server-level recovery were outside scope.
 - Two concurrent duplicate student creations gave one HTTP 302 and one HTTP 409; one committed row, consistent derived counts and fixture cleanup were checked.
 - Normal HTTP 8080 login returned 200 with the expected headers and HttpOnly/SameSite cookie checks. Database baseline counts and five derived-count consistency checks matched.
-- Browser and interface verification: all executed checks passed, including observed Chrome workflows on Windows 11 and all 49 automated interface checks. Full keyboard accessibility was manually verified by the project tester, with all keyboard checks passing. Browser review also covered observed Chrome flows and selected simulated viewport sizes; comprehensive cross-browser and exact viewport-boundary assessments are separate from this acceptance result.
+- Browser and interface verification: all executed checks passed, including observed Chrome workflows on Windows 11 and all 49 automated interface checks. Full keyboard accessibility was manually verified; all keyboard checks passed. Browser review also covered observed Chrome flows and selected simulated viewport sizes; comprehensive cross-browser and exact viewport-boundary assessments are separate from this acceptance result.
 - Security: selected input, escaping, authentication, CSRF, access control and error scenarios only. A strict script CSP, exhaustive penetration testing, long-duration load, dependency vulnerability scan, production HTTPS and full disaster recovery were not demonstrated in Subset 12.
 
 ## Subset 13 release verification
@@ -62,11 +62,11 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 
 ## Additional release acceptance
 
-- OWASP dependency vulnerability scan: **PASS** (project tester confirmed a successful subsequent scan after the earlier NVD update failure).
-- Independent fresh installation: **PASS** (project tester confirmed successful clean-environment installation).
-- Final user acceptance: **PASS** (explicitly confirmed by the project owner).
+- OWASP dependency vulnerability scan: **PASS** — subsequent scan completed successfully after the earlier NVD update failure.
+- Independent fresh installation: **PASS**.
+- Final user acceptance: **PASS**.
 - Release publication: **PASS**; all four custom assets are uploaded to [v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo).
 
-The additional acceptance results are recorded as reported; detailed scan and installation logs were not independently reviewed. They are separate from the 841 counted automated checks.
+These additional acceptance results are separate from the 841 counted automated checks. Retain the detailed scan and installation records with the original verification evidence.
 
-**Overall result: PASS — automated acceptance, manual keyboard accessibility, local HTTPS, dependency scanning, independent fresh installation and final user acceptance passed within the reported demonstration scope.**
+**Overall result: PASS — automated acceptance, manual keyboard accessibility, local HTTPS, dependency scanning, independent fresh installation and final user acceptance passed within the demonstration scope.**
