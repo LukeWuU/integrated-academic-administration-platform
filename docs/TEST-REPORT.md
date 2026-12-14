@@ -60,6 +60,13 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - Local release package: **PASS**; SHA-256 integrity checks passed.
 - Combined executed system assurance and release HTTPS checks: **841/841 passed, 0 failures**.
 
-Dependency vulnerability review, clean-install verification and release publication are separate from the results reported above.
+## Additional release acceptance
 
-**Overall result: PASS — all executed acceptance, manual keyboard accessibility and release HTTPS checks passed.**
+- OWASP dependency vulnerability scan: **PASS** (project tester confirmed a successful subsequent scan after the earlier NVD update failure).
+- Independent fresh installation: **PASS** (project tester confirmed successful clean-environment installation).
+- Final user acceptance: **PASS** (explicitly confirmed by the project owner).
+- Release publication: **PASS**; all four custom assets are uploaded to [v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo).
+
+The additional acceptance results are recorded as reported; detailed scan and installation logs were not independently reviewed. They are separate from the 841 counted automated checks.
+
+**Overall result: PASS — automated acceptance, manual keyboard accessibility, local HTTPS, dependency scanning, independent fresh installation and final user acceptance passed within the reported demonstration scope.**
