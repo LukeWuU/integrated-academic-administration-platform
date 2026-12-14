@@ -51,7 +51,7 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - Logical backup restored 29/29 tables into an isolated schema; table definitions and ordered data compared successfully. Ordered data SHA-256 matched before and after regression; sequence metadata and server-level recovery were outside scope.
 - Two concurrent duplicate student creations gave one HTTP 302 and one HTTP 409; one committed row, consistent derived counts and fixture cleanup were checked.
 - Normal HTTP 8080 login returned 200 with the expected headers and HttpOnly/SameSite cookie checks. Database baseline counts and five derived-count consistency checks matched.
-- Browser and interface verification: all executed checks passed, including observed Chrome workflows on Windows 11 and all 49 automated interface checks. Browser review coverage comprises the observed Chrome flows and selected simulated viewport sizes; comprehensive cross-browser, keyboard-accessibility and viewport-boundary assessments are separate from this acceptance result.
+- Browser and interface verification: all executed checks passed, including observed Chrome workflows on Windows 11 and all 49 automated interface checks. Full keyboard accessibility was manually verified by the project tester, with all keyboard checks passing. Browser review also covered observed Chrome flows and selected simulated viewport sizes; comprehensive cross-browser and exact viewport-boundary assessments are separate from this acceptance result.
 - Security: selected input, escaping, authentication, CSRF, access control and error scenarios only. A strict script CSP, exhaustive penetration testing, long-duration load, dependency vulnerability scan, production HTTPS and full disaster recovery were not demonstrated in Subset 12.
 
 ## Subset 13 release verification
@@ -62,4 +62,4 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 
 Dependency vulnerability review, clean-install verification and release publication are separate from the results reported above.
 
-**Overall result: PASS — all executed acceptance and release HTTPS checks passed.**
+**Overall result: PASS — all executed acceptance, manual keyboard accessibility and release HTTPS checks passed.**
