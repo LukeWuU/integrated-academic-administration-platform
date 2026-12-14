@@ -1,0 +1,32 @@
+/* Shared interface layout. Business controls retain their original names and values. */
+.dashboard-shell { max-width: 1440px; }
+.workspace { grid-template-columns: 220px minmax(0, 1fr); }
+.main-panel, .welcome-content { min-width: 0; }
+.sidebar { align-self: start; }
+.sidebar .menu-current { margin: 4px 8px; padding: 10px 12px; color: #234e77; text-decoration: none; border-radius: 3px; }
+.sidebar .menu-current:hover { background: #c6d8e8; text-decoration: underline; }
+.sidebar .menu-current[aria-current="page"] { background: #365d83; color: #fff; border-color: #284766; }
+.sidebar .logout-form { margin: 16px 8px; }
+.sidebar .logout-form button { width: 100%; }
+a:focus-visible, summary:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #347ab7; outline-offset: 2px; }
+input[type=checkbox], input[type=radio] { width: auto; }
+input:not([type=hidden]), select, textarea { max-width: 100%; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.table-scroll table { min-width: 640px; }
+.table-scroll td, .table-scroll th { overflow-wrap: normal; word-break: normal; }
+.table-scroll td:first-child, .table-scroll th:last-child, .table-scroll td:last-child > a { white-space: nowrap; }
+.table-scroll td:last-child > a { display: inline-block; margin-bottom: 4px; }
+.student-search, .moral-content .moral-search { grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); }
+.student-search label, .moral-search label { min-width: 0; }
+.student-search input::placeholder, .moral-search input::placeholder { color: #566b7e; }
+.error-page-content { padding: 32px 24px; }
+.error-page-content a { color: #234e77; }
+@media screen and (max-width: 760px) {
+    body { padding: 8px; }
+    .dashboard-shell, .login-shell { margin: 8px auto; }
+    .workspace { grid-template-columns: minmax(0, 1fr); }
+    .welcome-content { padding: 14px; }
+    .system-banner { padding: 18px 14px; }
+    .status-content dl, .student-content dl, #class-panel .class-details, #dormitory-panel .dormitory-details { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .management-form { padding: 12px; }
+}

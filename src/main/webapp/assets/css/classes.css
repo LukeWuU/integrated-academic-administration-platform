@@ -1,0 +1,10 @@
+#class-panel .table-scroll { overflow-x: auto; }
+#class-panel table { table-layout: auto; min-width: 640px; }
+#class-panel th, #class-panel td { overflow-wrap: normal; word-break: normal; }
+#class-panel th, #class-panel button, #class-panel td:first-child { white-space: nowrap; }
+#class-panel .management-form { max-width: 720px; margin-bottom: 20px; }
+#class-panel td .management-form { min-width: 220px; padding: 8px; }
+#class-panel .student-search { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+#class-panel .class-details { display: grid; grid-template-columns: minmax(120px, 220px) 1fr; gap: 12px; margin-bottom: 24px; }
+#class-panel .class-details dt { font-weight: bold; }
+#class-panel .class-details dd { margin: 0; overflow-wrap: anywhere; }

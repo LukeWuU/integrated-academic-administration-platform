@@ -1,0 +1,9 @@
+.student-search { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 12px; align-items: end; padding: 14px; margin-bottom: 18px; border: 1px solid #b8c6d3; background: #f1f5f8; }
+.student-search label { display: block; font-size: 13px; }
+.student-search input { margin-top: 5px; }
+.student-content .pagination { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; align-items: center; }
+.student-content dl { max-width: 700px; grid-template-columns: minmax(120px, 180px) minmax(0,1fr); }
+.student-content .student-editor { max-width: 720px; }
+.student-content table form { margin: 4px 0 0; }
+.student-content table button { padding: 4px 8px; font-size: 13px; }
+.sidebar a.menu-current { color: #234e77; }

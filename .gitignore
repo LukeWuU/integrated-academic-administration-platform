@@ -1,0 +1,73 @@
+# Maven build output
+target/
+*.class
+*.war
+
+# Java temporary files
+*.log
+*.tmp
+*.hprof
+hs_err_pid*
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+*.local.properties
+database.properties
+application-local.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary output
+temp/
+logs/
+
+# Subset 13 additions - merge into existing .gitignore
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.class
+*.war
+*.jar
+*.zip
+*.log
+*.mp4
+*.p12
+*.pfx
+*.jks
+*.key
+*.pem
+*.crt
+*.cer
+.env
+.env.*
+!.env.example
+**/credentials/
+**/Credentials/
+**/backups/
+**/Backups/
+**/reports/
+**/Reports/
+**/private-data-snapshot.sql
+**/sims-full.sql
+**/application-*.xml
+**/database-sims_app.xml
+**/accounts-initialized.ok
+**/.mylogin.cnf
+
+# Single root README policy
+**/[Rr][Ee][Aa][Dd][Mm][Ee]*
+!/README.md

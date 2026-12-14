@@ -1,0 +1,215 @@
+﻿TABLE_NAME	ORDINAL_POSITION	COLUMN_NAME	COLUMN_TYPE	IS_NULLABLE	COLUMN_KEY	EXTRA
+administrator_info	1	administrator_id	varchar(16)	NO	PRI	
+administrator_info	2	administrator_name	varchar(50)	NO		
+administrator_info	3	telephone	varchar(11)	YES		
+administrator_info	4	remark	varchar(200)	YES		
+book_info	1	book_id	varchar(16)	NO	PRI	
+book_info	2	book_name	varchar(100)	NO		
+book_info	3	price	decimal(10,2)	YES		
+book_info	4	publish_date	date	YES		
+book_info	5	publisher	varchar(100)	YES		
+book_info	6	publish_edition	varchar(100)	YES		
+book_info	7	page_count	int unsigned	YES		
+book_info	8	remark	varchar(200)	YES		
+class_info	1	class_id	varchar(6)	NO	PRI	
+class_info	2	major_id	varchar(8)	NO	MUL	
+class_info	3	class_name	varchar(100)	NO		
+class_info	4	student_count	int unsigned	NO		
+class_info	5	college_id	varchar(10)	NO	MUL	
+class_info	6	remark	varchar(200)	YES		
+college_info	1	college_id	varchar(10)	NO	PRI	
+college_info	2	college_name	varchar(100)	NO		
+college_info	3	college_type	varchar(50)	YES		
+college_info	4	university_name	varchar(100)	YES		
+college_info	5	student_count	int unsigned	NO		
+college_info	6	teacher_count	int unsigned	NO		
+college_info	7	college_address	varchar(200)	YES		
+college_info	8	remark	varchar(200)	YES		
+course_info	1	course_id	varchar(8)	NO	PRI	
+course_info	2	course_name	varchar(100)	NO		
+course_info	3	precourse	varchar(100)	YES		
+course_info	4	period	int unsigned	NO		
+course_info	5	credit	int unsigned	NO		
+course_info	6	book_id	varchar(16)	YES	MUL	
+course_info	7	remark	varchar(200)	YES		
+course_selection	1	student_id	varchar(16)	NO	PRI	
+course_selection	2	course_id	varchar(8)	NO	PRI	
+course_selection	3	selected_at	datetime	NO		DEFAULT_GENERATED
+dormitory_info	1	dormitory_id	varchar(5)	NO	PRI	
+dormitory_info	2	building_number	varchar(20)	NO	MUL	
+dormitory_info	3	room_number	varchar(20)	NO		
+dormitory_info	4	resident_count	int unsigned	NO		
+dormitory_info	5	dormitory_area	decimal(8,2)	YES		
+dormitory_info	6	dormitory_address	varchar(200)	YES		
+dormitory_info	7	remark	varchar(200)	YES		
+dormitory_rating	1	dormitory_id	varchar(5)	NO	PRI	
+dormitory_rating	2	rating_month	date	NO	PRI	
+dormitory_rating	3	score	decimal(5,2)	NO		
+dormitory_rating	4	remark	varchar(200)	NO		
+dormitory_request	1	request_id	bigint unsigned	NO	PRI	auto_increment
+dormitory_request	2	request_type	varchar(12)	NO		
+dormitory_request	3	request_state	varchar(20)	NO		
+dormitory_request	4	student_id	varchar(16)	NO	MUL	
+dormitory_request	5	dormitory_id	varchar(5)	NO	MUL	
+dormitory_request	6	other_student_id	varchar(16)	YES	MUL	
+dormitory_request	7	other_dormitory_id	varchar(5)	YES	MUL	
+dormitory_request	8	rating_month	date	YES		
+dormitory_request	9	reason	varchar(200)	NO		
+dormitory_request	10	decision	varchar(200)	YES		
+dormitory_request	11	created_at	datetime	NO		DEFAULT_GENERATED
+dormitory_request	12	consent_at	datetime	YES		
+dormitory_request	13	decided_at	datetime	YES		
+dormitory_request	14	decided_by	bigint unsigned	YES		
+grade_info	1	student_id	varchar(16)	NO	PRI	
+grade_info	2	course_id	varchar(8)	NO	PRI	
+grade_info	3	score	decimal(5,2)	YES		
+grade_info	4	transfer_date	datetime	YES		
+grade_info	5	remark	varchar(200)	YES		
+grade_request	1	request_id	bigint unsigned	NO	PRI	auto_increment
+grade_request	2	student_id	varchar(16)	NO	MUL	
+grade_request	3	course_id	varchar(8)	NO		
+grade_request	4	request_type	enum('CORRECTION','REVIEW')	NO		
+grade_request	5	request_state	enum('PENDING','APPROVED','REJECTED','ASSIGNED','RESOLVED')	NO		
+grade_request	6	requester_id	bigint unsigned	NO		
+grade_request	7	old_score	decimal(5,2)	YES		
+grade_request	8	proposed_score	decimal(5,2)	YES		
+grade_request	9	old_transfer_date	datetime	YES		
+grade_request	10	reason	varchar(200)	NO		
+grade_request	11	decision	varchar(200)	YES		
+grade_request	12	reviewer_id	varchar(16)	YES		
+grade_request	13	assigned_by	bigint unsigned	YES		
+grade_request	14	decided_by	bigint unsigned	YES		
+grade_request	15	review_result	varchar(200)	YES		
+grade_request	16	review_score	decimal(5,2)	YES		
+grade_request	17	created_at	datetime	NO		DEFAULT_GENERATED
+grade_request	18	decided_at	datetime	YES		
+graduation_destination	1	status_id	varchar(16)	NO	PRI	
+graduation_destination	2	destination_type	varchar(20)	NO		
+graduation_destination	3	destination_name	varchar(200)	YES		
+graduation_destination	4	recorded_at	datetime	NO		DEFAULT_GENERATED
+lesson_info	1	teacher_id	varchar(16)	NO	PRI	
+lesson_info	2	course_id	varchar(8)	NO	PRI	
+lesson_info	3	class_time	datetime	NO	PRI	
+lesson_info	4	class_id	varchar(6)	NO	PRI	
+lesson_info	5	student_count	int unsigned	NO		
+lesson_info	6	remark	varchar(200)	YES		
+major_info	1	major_id	varchar(8)	NO	PRI	
+major_info	2	major_name	varchar(100)	NO		
+major_info	3	major_type	varchar(50)	YES		
+major_info	4	college_id	varchar(10)	NO	MUL	
+major_info	5	student_count	int unsigned	NO		
+major_info	6	remark	varchar(200)	YES		
+moral_indicator_info	1	moral_indicator_id	varchar(16)	NO	PRI	
+moral_indicator_info	2	moral_id	varchar(12)	NO	MUL	
+moral_indicator_info	3	moral_name	varchar(100)	NO		
+moral_indicator_info	4	moral_type	varchar(100)	YES		
+moral_indicator_info	5	max_score	decimal(5,2)	NO		
+moral_indicator_info	6	remark	varchar(200)	YES		
+moral_info	1	moral_id	varchar(12)	NO	PRI	
+moral_info	2	moral_type	varchar(100)	NO		
+moral_info	3	moral_sum	decimal(5,2)	NO		
+moral_info	4	remark	varchar(200)	YES		
+permission_info	1	permission_id	varchar(64)	NO	PRI	
+permission_info	2	permission_name	varchar(100)	NO		
+permission_info	3	remark	varchar(200)	YES		
+role_info	1	role_id	varchar(32)	NO	PRI	
+role_info	2	role_name	varchar(50)	NO		
+role_info	3	account_type	varchar(16)	NO		
+role_info	4	remark	varchar(200)	YES		
+role_permission	1	role_id	varchar(32)	NO	PRI	
+role_permission	2	permission_id	varchar(64)	NO	PRI	
+scholarship_info	1	scholarship_id	varchar(16)	NO	PRI	
+scholarship_info	2	student_id	varchar(16)	NO	UNI	
+scholarship_info	3	scholarship_name	varchar(50)	NO		
+scholarship_info	4	scholarship_quota	int unsigned	YES		
+scholarship_info	5	amount	decimal(10,2)	NO		
+scholarship_info	6	scholarship_type	varchar(100)	YES		
+scholarship_info	7	awarding_organization	varchar(100)	YES		
+scholarship_info	8	award_date	date	YES		
+scholarship_info	9	remark	varchar(200)	YES		
+scholarship_request	1	request_id	bigint unsigned	NO	PRI	auto_increment
+scholarship_request	2	student_id	varchar(16)	NO	MUL	
+scholarship_request	3	scholarship_name	varchar(50)	NO		
+scholarship_request	4	reason	varchar(200)	NO		
+scholarship_request	5	request_state	varchar(12)	NO		
+scholarship_request	6	review_note	varchar(200)	YES		
+scholarship_request	7	reviewed_at	datetime	YES		
+scholarship_request	8	reviewed_by	bigint unsigned	YES		
+scholarship_request	9	decision	varchar(200)	YES		
+scholarship_request	10	scholarship_id	varchar(16)	YES	MUL	
+scholarship_request	11	created_at	datetime	NO		DEFAULT_GENERATED
+scholarship_request	12	decided_at	datetime	YES		
+scholarship_request	13	decided_by	bigint unsigned	YES		
+status_event	1	event_id	bigint unsigned	NO	PRI	auto_increment
+status_event	2	status_id	varchar(16)	NO	MUL	
+status_event	3	event_type	varchar(12)	NO		
+status_event	4	event_date	date	NO		
+status_event	5	description	varchar(200)	NO		
+status_history	1	history_id	bigint unsigned	NO	PRI	auto_increment
+status_history	2	status_id	varchar(16)	NO	MUL	
+status_history	3	old_state	varchar(50)	NO		
+status_history	4	new_state	varchar(50)	NO		
+status_history	5	reason	varchar(200)	NO		
+status_history	6	changed_at	datetime	NO		DEFAULT_GENERATED
+status_history	7	changed_by	bigint unsigned	NO		
+status_info	1	status_id	varchar(16)	NO	PRI	
+status_info	2	student_id	varchar(16)	NO	UNI	
+status_info	3	status_state	varchar(50)	NO		
+status_info	4	punishment	varchar(100)	YES		
+status_info	5	financial_aid	varchar(100)	YES		
+status_info	6	study_score	varchar(100)	YES		
+status_info	7	cet_score	varchar(100)	YES		
+status_info	8	enrollment_date	date	YES		
+status_info	9	graduation_date	date	YES		
+status_info	10	degree	varchar(100)	YES		
+status_info	11	remark	varchar(200)	YES		
+status_info	12	archived_at	datetime	YES		
+student_info	1	student_id	varchar(16)	NO	PRI	
+student_info	2	student_name	varchar(50)	NO		
+student_info	3	age	int unsigned	YES		
+student_info	4	card_id	varchar(18)	YES		
+student_info	5	telephone	varchar(11)	YES		
+student_info	6	birthday	date	YES		
+student_info	7	source	varchar(100)	YES		
+student_info	8	enrollment_date	date	YES		
+student_info	9	address	varchar(100)	YES		
+student_info	10	dormitory_id	varchar(5)	YES	MUL	
+student_info	11	major_id	varchar(8)	NO	MUL	
+student_info	12	class_id	varchar(6)	NO	MUL	
+student_info	13	college_id	varchar(10)	NO	MUL	
+student_info	14	remark	varchar(200)	YES		
+student_moral_record	1	student_id	varchar(16)	NO	PRI	
+student_moral_record	2	moral_indicator_id	varchar(16)	NO	PRI	
+student_moral_record	3	teacher_id	varchar(16)	NO	PRI	
+student_moral_record	4	study_year	tinyint unsigned	NO	PRI	
+student_moral_record	5	semester	tinyint unsigned	NO	PRI	
+student_moral_record	6	score	decimal(5,2)	NO		
+student_moral_record	7	score_date	date	NO		
+student_moral_record	8	remark	varchar(200)	YES		
+teacher_info	1	teacher_id	varchar(16)	NO	PRI	
+teacher_info	2	teacher_name	varchar(50)	NO		
+teacher_info	3	age	int unsigned	YES		
+teacher_info	4	card_id	varchar(18)	YES		
+teacher_info	5	telephone	varchar(11)	YES		
+teacher_info	6	birthday	date	YES		
+teacher_info	7	teaching_start_date	date	YES		
+teacher_info	8	professional_title	varchar(100)	YES		
+teacher_info	9	educational_background	varchar(100)	YES		
+teacher_info	10	department	varchar(100)	YES		
+teacher_info	11	college_id	varchar(10)	NO	MUL	
+teacher_info	12	remark	varchar(200)	YES		
+tuition_info	1	tuition_id	varchar(16)	NO	PRI	
+tuition_info	2	student_id	varchar(16)	NO	UNI	
+tuition_info	3	amount	decimal(10,2)	NO		
+tuition_info	4	payment_date	date	NO		
+tuition_info	5	remark	varchar(200)	YES		
+user_account	1	account_id	bigint unsigned	NO	PRI	auto_increment
+user_account	2	username	varchar(50)	NO	UNI	
+user_account	3	password_hash	varchar(255)	NO		
+user_account	4	role_id	varchar(32)	NO	MUL	
+user_account	5	account_type	varchar(16)	NO		
+user_account	6	student_id	varchar(16)	YES	UNI	
+user_account	7	teacher_id	varchar(16)	YES	UNI	
+user_account	8	administrator_id	varchar(16)	YES	UNI	
+user_account	9	enabled	tinyint unsigned	NO		
+user_account	10	created_at	timestamp	NO		DEFAULT_GENERATED

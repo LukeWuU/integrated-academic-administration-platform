@@ -1,0 +1,7 @@
+#course-panel .table-scroll { overflow-x: auto; }
+#course-panel table { table-layout: auto; min-width: 640px; }
+#course-panel th, #course-panel td { overflow-wrap: normal; word-break: normal; }
+#course-panel th, #course-panel button, #course-panel td:first-child { white-space: nowrap; }
+#course-panel .management-form { max-width: 720px; margin-bottom: 20px; }
+#course-panel td .management-form { min-width: 220px; padding: 8px; }
+#course-panel .student-search { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }

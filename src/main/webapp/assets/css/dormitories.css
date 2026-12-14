@@ -1,0 +1,10 @@
+#dormitory-panel .table-scroll { overflow-x: auto; }
+#dormitory-panel table { table-layout: auto; min-width: 640px; }
+#dormitory-panel th, #dormitory-panel td { overflow-wrap: normal; word-break: normal; }
+#dormitory-panel th, #dormitory-panel button, #dormitory-panel td:first-child { white-space: nowrap; }
+#dormitory-panel .management-form { max-width: 720px; margin-bottom: 20px; }
+#dormitory-panel td .management-form { min-width: 220px; padding: 8px; }
+#dormitory-panel .student-search { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+#dormitory-panel .dormitory-details { display: grid; grid-template-columns: minmax(120px, 220px) 1fr; gap: 12px; margin-bottom: 24px; }
+#dormitory-panel .dormitory-details dt { font-weight: bold; }
+#dormitory-panel .dormitory-details dd { margin: 0; overflow-wrap: anywhere; }

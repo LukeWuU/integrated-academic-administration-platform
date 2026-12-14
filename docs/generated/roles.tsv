@@ -1,0 +1,4 @@
+﻿role_id	role_name	account_type
+ADMINISTRATOR	Administrator	ADMINISTRATOR
+STUDENT	Student	STUDENT
+TEACHER	Teacher	TEACHER

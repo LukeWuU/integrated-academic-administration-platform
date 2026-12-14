@@ -1,0 +1,57 @@
+# Accepted system assurance results
+
+These are reported results from the user's accepted Subset 12 local run, not a new test execution by this package. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
+
+| Independent policy suite | Passed / Total |
+|---|---:|
+| Login | 16/16 |
+| Session | 17/17 |
+| Management | 20/20 |
+| Student | 20/20 |
+| Grade | 22/22 |
+| Course | 24/24 |
+| Class | 20/20 |
+| Dormitory | 28/28 |
+| Status | 33/33 |
+| Moral | 34/34 |
+| **Total** | **234/234** |
+
+| Web suite | Passed / Total |
+|---|---:|
+| Management | 39/39 |
+| Authentication | 30/30 |
+| Session | 22/22 |
+| Students | 30/30 |
+| Grades | 41/41 |
+| Courses | 51/51 |
+| Classes | 52/52 |
+| Dormitories | 78/78 |
+| Status | 84/84 |
+| Moral | 71/71 |
+| Interface | 49/49 |
+| Assurance | 43/43 |
+| **Total** | **590/590** |
+
+**Combined: 824/824, 0 failures.** The 43 assurance checks are included in the 590; the 180 performance requests, browser checks and restore checks are separate. The earlier helper ExecutionException was followed by successful focused and full retests; the original inner exception was not recorded.
+
+## Performance: complete second run
+
+Local authenticated Student Information reads, four synthetic students, three role sessions, nine excluded warm-up requests.
+
+| Workers | Requests | Errors | Mean ms | P50 ms | P95 ms | Max ms | req/s |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 30 | 0 | 22.98 | 22.87 | 25.44 | 25.70 | 43.49 |
+| 5 | 50 | 0 | 33.71 | 33.22 | 39.97 | 42.74 | 144.68 |
+| 10 | 100 | 0 | 60.78 | 57.92 | 98.04 | 131.92 | 152.31 |
+
+Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeeded. A separate earlier run also reported 180/180, not pooled with the final run. This is a smoke load test, not a capacity claim or a production SLA.
+
+## Additional evidence
+
+- Logical backup restored 29/29 tables into an isolated schema; table definitions and ordered data compared successfully. Ordered data SHA-256 matched before and after regression; sequence metadata and server-level recovery were outside scope.
+- Two concurrent duplicate student creations gave one HTTP 302 and one HTTP 409; one committed row, consistent derived counts and fixture cleanup were checked.
+- Normal HTTP 8080 login returned 200 with the expected headers and HttpOnly/SameSite cookie checks. Database baseline counts and five derived-count consistency checks matched.
+- Chrome on Windows 11: observed flows passed; device simulation was partial, not physical-device testing. Edge, Firefox and Safari were NOT TESTED. Full keyboard accessibility and all precise viewport boundaries were not verified.
+- Security: selected input, escaping, authentication, CSRF, access control and error scenarios only. A strict script CSP, exhaustive penetration testing, long-duration load, dependency vulnerability scan, production HTTPS and full disaster recovery were not demonstrated in Subset 12.
+
+Subset 13 local HTTPS smoke check, dependency review, clean-install verification and release publication must be recorded separately. Do not silently change NOT TESTED into PASS.

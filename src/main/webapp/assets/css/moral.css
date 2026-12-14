@@ -1,0 +1,7 @@
+.moral-content .table-scroll { overflow-x: auto; }
+.moral-content table { width: 100%; table-layout: auto; }
+.moral-content th, .moral-content td { word-break: normal; overflow-wrap: normal; }
+.moral-content td:first-child { white-space: nowrap; }
+.moral-content .moral-search { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: 12px; max-width: none; align-items: end; }
+.moral-content details form { min-width: 220px; }
+.moral-content .moral-notice { background: #e0f4e7; border: 1px solid #a3c7ad; padding: 12px; }

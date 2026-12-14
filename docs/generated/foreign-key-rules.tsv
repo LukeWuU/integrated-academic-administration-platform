@@ -1,0 +1,41 @@
+﻿TABLE_NAME	CONSTRAINT_NAME	REFERENCED_TABLE_NAME	UPDATE_RULE	DELETE_RULE
+class_info	fk_class_college	college_info	RESTRICT	RESTRICT
+class_info	fk_class_major_college	major_info	RESTRICT	RESTRICT
+course_info	fk_course_book	book_info	NO ACTION	NO ACTION
+course_selection	fk_selection_course	course_info	NO ACTION	NO ACTION
+course_selection	fk_selection_student	student_info	NO ACTION	NO ACTION
+dormitory_rating	fk_rating_dormitory	dormitory_info	NO ACTION	NO ACTION
+dormitory_request	fk_dorm_request_other	student_info	NO ACTION	NO ACTION
+dormitory_request	fk_dorm_request_other_room	dormitory_info	NO ACTION	NO ACTION
+dormitory_request	fk_dorm_request_rating	dormitory_rating	NO ACTION	NO ACTION
+dormitory_request	fk_dorm_request_room	dormitory_info	NO ACTION	NO ACTION
+dormitory_request	fk_dorm_request_student	student_info	NO ACTION	NO ACTION
+grade_info	fk_grade_course	course_info	NO ACTION	NO ACTION
+grade_info	fk_grade_student	student_info	NO ACTION	NO ACTION
+graduation_destination	fk_destination_status	status_info	NO ACTION	NO ACTION
+lesson_info	fk_lesson_class	class_info	NO ACTION	NO ACTION
+lesson_info	fk_lesson_course	course_info	NO ACTION	NO ACTION
+lesson_info	fk_lesson_teacher	teacher_info	NO ACTION	NO ACTION
+major_info	fk_major_college	college_info	RESTRICT	RESTRICT
+moral_indicator_info	fk_moral_indicator_category	moral_info	RESTRICT	RESTRICT
+role_permission	fk_role_permission_permission	permission_info	NO ACTION	NO ACTION
+role_permission	fk_role_permission_role	role_info	NO ACTION	NO ACTION
+scholarship_info	fk_scholarship_student	student_info	RESTRICT	RESTRICT
+scholarship_request	fk_sch_request_award	scholarship_info	NO ACTION	NO ACTION
+scholarship_request	fk_sch_request_student	student_info	NO ACTION	NO ACTION
+status_event	fk_event_status	status_info	NO ACTION	NO ACTION
+status_history	fk_history_status	status_info	NO ACTION	NO ACTION
+status_info	fk_status_student	student_info	RESTRICT	RESTRICT
+student_info	fk_student_class	class_info	NO ACTION	NO ACTION
+student_info	fk_student_college	college_info	NO ACTION	NO ACTION
+student_info	fk_student_dormitory	dormitory_info	NO ACTION	NO ACTION
+student_info	fk_student_major	major_info	NO ACTION	NO ACTION
+student_moral_record	fk_moral_record_indicator	moral_indicator_info	RESTRICT	RESTRICT
+student_moral_record	fk_moral_record_student	student_info	RESTRICT	RESTRICT
+student_moral_record	fk_moral_record_teacher	teacher_info	RESTRICT	RESTRICT
+teacher_info	fk_teacher_college	college_info	NO ACTION	NO ACTION
+tuition_info	fk_tuition_student	student_info	RESTRICT	RESTRICT
+user_account	fk_account_administrator	administrator_info	NO ACTION	NO ACTION
+user_account	fk_account_role	role_info	NO ACTION	NO ACTION
+user_account	fk_account_student	student_info	NO ACTION	NO ACTION
+user_account	fk_account_teacher	teacher_info	NO ACTION	NO ACTION

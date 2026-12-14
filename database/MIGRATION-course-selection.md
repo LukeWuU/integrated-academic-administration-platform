@@ -1,0 +1,5 @@
+# Course selection schema
+
+Apply `06-course-selection.sql` as a database administrator before deploying the course module. The application account retains its existing data manipulation privileges. The table has a composite primary key and two restrictive foreign keys. Existing grades and class teaching assignments are not converted into elective selections. Selection records are separate from class sizes and are initially empty. The course selection module allows students to select courses offered to their current class; administrators may manage these records, and teachers may view selections within assigned classes and courses. Withdrawal removes the selection record but does not remove grades. The course and textbook identifiers remain immutable. The existing precourse field is a descriptive reference, not an enforced prerequisite graph.
+
+Run the automated integration suite only against the local demonstration database. The suite uses unique temporary course and textbook identifiers and compares data before and after cleanup. Do not deploy a test WAR or use the integration runner against a production database.

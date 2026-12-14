@@ -1,0 +1,19 @@
+.management-content h3:not(:first-child) { margin-top: 28px; }
+.table-scroll { overflow-x: auto; }
+.management-content table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.management-content th, .management-content td { border: 1px solid #b8c6d3; padding: 10px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.management-content th { background: #d6e3ef; }
+.management-content tr:nth-child(even) { background: #f2f5f8; }
+.management-content form { margin-top: 8px; }
+.management-form { max-width: 650px; padding: 16px; background: #f1f5f8; border: 1px solid #b8c6d3; }
+.management-form label, .compact-form label { display: block; margin: 8px 0; }
+.management-form select, .compact-form select { display: block; width: 100%; padding: 9px; font: inherit; border: 1px solid #9cabb9; }
+.management-content button { margin: 6px 0; padding: 8px 14px; }
+.management-content .secondary { background: #66798a; }
+.management-content summary { cursor: pointer; color: #234e77; }
+.management-content a { color: #234e77; }
+.management-content .notice { padding: 12px; background: #e5f5e9; color: #175b36; border: 1px solid #a4cbb2; }
+.permission-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(215px,1fr)); gap: 2px 10px; }
+.permission-grid label { font-weight: normal; }
+.permission-grid input[type=checkbox] { width: auto; }
+.management-content fieldset { margin: 16px 0; border: 1px solid #b8c6d3; }

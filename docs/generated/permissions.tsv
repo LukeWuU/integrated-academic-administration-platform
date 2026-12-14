@@ -1,0 +1,25 @@
+﻿permission_id	permission_name
+course.manage	course manage
+course.read.assigned	course read assigned
+course.read.self	course read self
+finance.manage	finance manage
+finance.read.self	finance read self
+grade.manage	grade manage
+grade.read.assigned	grade read assigned
+grade.read.self	grade read self
+grade.write.assigned	grade write assigned
+moral.manage	moral manage
+moral.read.college	moral read college
+moral.read.self	moral read self
+moral.write.college	moral write college
+organization.manage	organization manage
+password.change.self	password change self
+profile.read.self	profile read self
+status.manage	status manage
+status.read.assigned	status read assigned
+status.read.self	status read self
+student.manage	student manage
+student.read.assigned	student read assigned
+student.read.self	student read self
+system.manage	system manage
+teacher.manage	teacher manage
