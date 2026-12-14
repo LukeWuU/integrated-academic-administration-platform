@@ -4,7 +4,7 @@ SIMS is a Java web application for academic administration. It provides role-bas
 
 ## Demonstration release and verification
 
-**[Download v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo)** — published pre-release, December 14, 2026.
+**[Download v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo)** — published pre-release.
 
 The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. Subsequent documentation updates on `main` do not change the tagged source or packaged WAR.
 
