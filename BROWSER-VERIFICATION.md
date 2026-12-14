@@ -2,7 +2,6 @@
 
 **Overall result: PASS — all executed automated system assurance, manual keyboard accessibility and release HTTPS checks passed.**
 
-Verification date: 2026-12-14  
 Tested source commit: `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
 | Verification suite | Total | Passed | Failed |
