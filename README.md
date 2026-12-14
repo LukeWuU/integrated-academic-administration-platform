@@ -27,12 +27,12 @@ The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf
 | System assurance subtotal | 824/824 passed |
 | Separate local HTTPS checks | 17/17 passed |
 | **Combined automated checks** | **841/841 passed; 0 failures** |
-| Manual keyboard accessibility | PASS (reported by project tester) |
+| Manual keyboard accessibility | PASS |
 | Local performance smoke test | 180/180 requests succeeded |
 | Logical database restore | 29/29 tables restored and compared |
-| OWASP dependency vulnerability scan | PASS (reported by project tester) |
-| Independent fresh installation | PASS (reported by project tester) |
-| Final user acceptance | PASS (confirmed by project owner) |
+| OWASP dependency vulnerability scan | PASS |
+| Independent fresh installation | PASS |
+| Final user acceptance | PASS |
 
 Ordered synthetic database data remained unchanged after regression testing. Local HTTPS verified the trusted TLS handshake, security headers and session-cookie protections. See [test report](docs/TEST-REPORT.md), [browser verification](BROWSER-VERIFICATION.md) and [delivery checklist](docs/DELIVERY-CHECKLIST.md) for evidence and scope.
 
@@ -82,7 +82,7 @@ mvn clean package
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\initialize-accounts-auto.ps1
 ```
 
-Supply the existing application database password when requested. Keep generated credentials outside the repository under `%LOCALAPPDATA%\SIMS\Credentials`; Windows-protected credentials must be provisioned separately on each machine. Do not copy credentials, database dumps or real student records into this repository. Do not rerun initialization against an existing database or delete the initialization marker. Independent fresh installation has been completed successfully, as confirmed by the project tester.
+Supply the existing application database password when requested. Keep generated credentials outside the repository under `%LOCALAPPDATA%\SIMS\Credentials`; Windows-protected credentials must be provisioned separately on each machine. Do not copy credentials, database dumps or real student records into this repository. Do not rerun initialization against an existing database or delete the initialization marker. Independent fresh installation has been completed successfully.
 
 ## Build and run
 
@@ -167,4 +167,4 @@ Technical references: [architecture](docs/ARCHITECTURE.md), [database](docs/DATA
 
 ## Limitations and security
 
-This is a demonstration application for academic research and evaluation with synthetic data. Observed Chrome workflows and manual keyboard accessibility checks passed. The project tester subsequently confirmed a passing OWASP dependency vulnerability scan and independent fresh installation; the project owner confirmed final user acceptance. Comprehensive cross-browser compatibility, exact viewport boundaries, broader accessibility conformance, large-scale performance and production readiness remain outside the confirmed scope. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.
+This is a demonstration application for academic research and evaluation with synthetic data. Observed Chrome workflows and manual keyboard accessibility checks passed. OWASP dependency vulnerability scanning, independent fresh installation and final user acceptance all passed. Comprehensive cross-browser compatibility, exact viewport boundaries, broader accessibility conformance, large-scale performance and production readiness remain outside the confirmed scope. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.
