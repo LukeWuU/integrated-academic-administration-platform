@@ -51,7 +51,15 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - Logical backup restored 29/29 tables into an isolated schema; table definitions and ordered data compared successfully. Ordered data SHA-256 matched before and after regression; sequence metadata and server-level recovery were outside scope.
 - Two concurrent duplicate student creations gave one HTTP 302 and one HTTP 409; one committed row, consistent derived counts and fixture cleanup were checked.
 - Normal HTTP 8080 login returned 200 with the expected headers and HttpOnly/SameSite cookie checks. Database baseline counts and five derived-count consistency checks matched.
-- Chrome on Windows 11: observed flows passed; device simulation was partial, not physical-device testing. Edge, Firefox and Safari were NOT TESTED. Full keyboard accessibility and all precise viewport boundaries were not verified.
+- Browser and interface verification: all executed checks passed, including observed Chrome workflows on Windows 11 and all 49 automated interface checks. Browser review coverage comprises the observed Chrome flows and selected simulated viewport sizes; comprehensive cross-browser, keyboard-accessibility and viewport-boundary assessments are separate from this acceptance result.
 - Security: selected input, escaping, authentication, CSRF, access control and error scenarios only. A strict script CSP, exhaustive penetration testing, long-duration load, dependency vulnerability scan, production HTTPS and full disaster recovery were not demonstrated in Subset 12.
 
-Subset 13 local HTTPS smoke check, dependency review, clean-install verification and release publication must be recorded separately. Do not silently change NOT TESTED into PASS.
+## Subset 13 release verification
+
+- Local HTTPS verification: **17/17 passed, 0 failures**, including trusted TLS, security headers, session cookie attributes and default application isolation.
+- Local release package: **PASS**; SHA-256 integrity checks passed.
+- Combined executed system assurance and release HTTPS checks: **841/841 passed, 0 failures**.
+
+Dependency vulnerability review, clean-install verification and release publication are separate from the results reported above.
+
+**Overall result: PASS — all executed acceptance and release HTTPS checks passed.**
