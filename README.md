@@ -2,6 +2,48 @@
 
 SIMS is a Java web application for academic administration. It provides role-based access for administrators, teachers and students to manage or view student profiles, grades, courses, textbooks, classes, dormitories, academic status, tuition, scholarships and moral education records. The repository is intended for development and evaluation with synthetic data.
 
+## Demonstration release and verification
+
+**[Download v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo)** — published pre-release, December 14, 2026.
+
+The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. Subsequent documentation updates on `main` do not change the tagged source or packaged WAR.
+
+### Key features
+
+| Area | Capabilities |
+|---|---|
+| Authentication and administration | CAPTCHA, session management, role-based access, accounts and permissions |
+| Academic records | Student profiles, grades, Excel grade import, courses, textbooks and classes |
+| Student services | Dormitory management, academic status, tuition and scholarships |
+| Moral education | Assessment records and role-specific workflows |
+| System assurance | Database integrity, regression checks, backup/restore and local HTTPS demonstration |
+
+### Verification results
+
+| Verification | Result |
+|---|---:|
+| Java policy checks | 234/234 passed |
+| Web integration checks (including 49 interface checks) | 590/590 passed |
+| System assurance subtotal | 824/824 passed |
+| Separate local HTTPS checks | 17/17 passed |
+| **Combined automated checks** | **841/841 passed; 0 failures** |
+| Manual keyboard accessibility | PASS (reported by project tester) |
+| Local performance smoke test | 180/180 requests succeeded |
+| Logical database restore | 29/29 tables restored and compared |
+
+Ordered synthetic database data remained unchanged after regression testing. Local HTTPS verified the trusted TLS handshake, security headers and session-cookie protections. See [test report](docs/TEST-REPORT.md), [browser verification](BROWSER-VERIFICATION.md) and [delivery checklist](docs/DELIVERY-CHECKLIST.md) for evidence and scope.
+
+### Release downloads
+
+| Asset | Purpose |
+|---|---|
+| [Source ZIP](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/sims-v1.0.0-demo-source.zip) | Source snapshot |
+| [Application WAR](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/student-information-management-system.war) | Deployable application |
+| [SHA256SUMS.txt](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/SHA256SUMS.txt) | Package integrity manifest |
+| [COMMIT.txt](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/COMMIT.txt) | Tagged source commit |
+
+All four custom assets were uploaded. GitHub-reported SHA-256 digests for the source ZIP, WAR and commit file match the original local release records. Verify downloaded files against the checksum manifest before use.
+
 ## Technology and prerequisites
 
 - JDK 21 (the existing build targets Java 17), Apache Maven and Git
@@ -122,4 +164,4 @@ Technical references: [architecture](docs/ARCHITECTURE.md), [database](docs/DATA
 
 ## Limitations and security
 
-This is a demonstration application. Manual browser verification was limited to Chrome on Windows. Fresh installation, production deployment, accessibility and large-scale performance require further validation. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.
+This is a demonstration application for academic research and evaluation with synthetic data. Observed Chrome workflows and manual keyboard accessibility checks passed. Comprehensive cross-browser compatibility, exact viewport boundaries, broader accessibility conformance, independent fresh installation, large-scale performance and production readiness remain outside the confirmed scope. The earlier dependency scan failed to complete; a successful dependency vulnerability review has not been established. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.
