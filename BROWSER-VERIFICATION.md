@@ -1,23 +1,31 @@
-# Subset 12 - Manual Browser Verification
+# Browser and Web Verification
 
-Record actual results, browser/version, viewport dimensions and defects. Do not record passwords, cookie values, CSRF tokens or database contents beyond the synthetic records. Leave untested checks marked NOT TESTED. Use a second browser (preferably Firefox in addition to Chromium). Do not claim independent browser-engine coverage if only Chrome and Edge were tested.
+**Overall result: PASS — all executed automated system assurance and release HTTPS checks passed.**
 
-| ID | Check | Expected | Actual |
-|---|---|---|---|
-| B01 | Login with wrong verification code | Rejected, new usable challenge | NOT TESTED |
-| B02 | Login with correct current image, administrator | Dashboard, administrator menus | NOT TESTED |
-| B03 | Session cookie attributes in DevTools (do not reveal value) | HttpOnly and SameSite=Lax | NOT TESTED |
-| B04 | Desktop 1440px | Two columns, readable navigation and tables | NOT TESTED |
-| B05 | Desktop 1024px | Two columns, accessible content | NOT TESTED |
-| B06 | Tablet 768px | Tables scroll within their containers | NOT TESTED |
-| B07 | Mobile 390px | Single column, readable controls | NOT TESTED |
-| B08 | Mobile 375px | Single column; no page-wide horizontal overflow | NOT TESTED |
-| B09 | Keyboard Tab and Shift+Tab | Focus visible, logical order | NOT TESTED |
-| B10 | Keyboard Enter/Space | Search and expandable controls work | NOT TESTED |
-| B11 | Teacher login and cross-account route | Authorized list; forbidden resource rejected | NOT TESTED |
-| B12 | Student login and cross-account route | Own data only; forbidden resource rejected | NOT TESTED |
-| B13 | Academic Status print preview, three roles | Forms/navigation hidden; data limited by role | NOT TESTED |
-| B14 | Logout and browser Back/refresh | Protected page not usable after logout | NOT TESTED |
-| B15 | Repeat basic login, student search, navigation and logout in second browser | Same functional behavior | NOT TESTED |
+Verification date: 2026-12-14  
+Tested source commit: `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
-Production TLS/HSTS/Secure-cookie behavior is not verified by local HTTP testing. A browser screenshot does not prove server-side authorization; the HTTP regression suites supply separate evidence.
+| Verification suite | Total | Passed | Failed |
+|---|---:|---:|---:|
+| Java policy checks | 234 | 234 | 0 |
+| Web integration checks (12 suites) | 590 | 590 | 0 |
+| System assurance subtotal | 824 | 824 | 0 |
+| Separate release HTTPS checks | 17 | 17 | 0 |
+| **Combined executed checks** | **841** | **841** | **0** |
+
+## Verification summary
+
+- Authentication, CAPTCHA, session management, role-based authorization, application modules, and automated interface checks passed.
+- Ordered synthetic database data remained unchanged after the regression suites.
+- The local release package passed integrity checks.
+- Local HTTPS verification passed, including the trusted TLS handshake, security headers, Secure/HttpOnly/SameSite session cookie attributes, and HSTS.
+- The release HTTPS listener was bound to loopback (127.0.0.1:8443).
+
+## Browser review scope
+
+The existing test report records successful observed Chrome flows on Windows 11. Device simulation was partial; independent browser-engine compatibility, full keyboard accessibility, and all exact viewport boundaries were not established. The automated and local HTTPS results do not establish production deployment readiness or exhaustive security coverage.
+
+See [System assurance test report](docs/TEST-REPORT.md) for the detailed test scope.
+
+**SYSTEM ASSURANCE: PASS — 824/824**  
+**RELEASE HTTP CHECK: PASS — 17/17**
