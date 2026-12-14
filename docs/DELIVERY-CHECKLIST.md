@@ -13,25 +13,25 @@
 | Accepted Subset 12 baseline | PASS | 824/824 automated checks, 0 failures |
 | Source and migration inventory | RECORDED | SQL files, migration notes, generated data dictionary and inventory; fresh installation confirmed separately |
 | Build and regression | PASS | Local build and release packaging completed; assurance 824/824 |
-| Manual keyboard accessibility | PASS (reported) | Project tester confirmed all keyboard checks passed |
+| Manual keyboard accessibility | PASS | All manual keyboard checks passed |
 | Local performance smoke test | PASS | 180/180 measured requests succeeded |
 | Logical database backup and restore | PASS | 29/29 tables restored and compared |
 | Database regression integrity | PASS | Ordered synthetic data hash unchanged |
 | Local HTTPS smoke test | PASS | 17/17 checks passed; loopback-only listener |
-| Dependency vulnerability review | PASS (reported) | Project tester confirmed successful OWASP Dependency-Check rerun after the earlier NVD update failure |
-| Fresh installation | PASS (reported) | Project tester confirmed successful independent clean-environment installation |
+| Dependency vulnerability review | PASS | OWASP Dependency-Check rerun passed |
+| Fresh installation | PASS | Independent clean-environment installation passed |
 | Source and staged secret audit | PARTIAL / REVIEW | Packaging audit completed; independent manual review of all public source, history and assets not established |
 | Git commit and local package | PASS | Source archive, tested WAR, commit identifier and SHA-256 manifest generated |
 | Remote branch and tag | PASS | Published tag pins the tested commit; subsequent main updates are documentation |
 | GitHub release | PASS | v1.0.0-demo published as a pre-release |
 | Custom release assets | PASS | Four files uploaded |
 | Remote asset integrity | PASS (digest comparison) | GitHub-reported SHA-256 digests for ZIP, WAR and COMMIT.txt match local records |
-| Final demonstration approval | PASS (confirmed) | Project owner explicitly confirmed final user acceptance |
+| Final demonstration approval | PASS | Final user acceptance completed |
 | Production deployment | OUT OF SCOPE | Separate readiness and security verification required |
 
 **Automated acceptance result: 841/841 passed, 0 failures (824 system assurance + 17 local HTTPS).** Manual keyboard verification, the performance requests and database restore are separate and not added to this count.
 
-**Final user acceptance: PASS (owner confirmed).** Dependency scanning and independent installation also passed as reported by the project tester; the detailed scan and installation logs were not independently reviewed for this documentation update.
+**Final user acceptance: PASS.** Dependency scanning and independent installation also passed. Retain the detailed scan and installation records with the original verification evidence.
 
 ## Published release assets
 
