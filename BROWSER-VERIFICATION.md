@@ -23,7 +23,7 @@ Tested source commit: `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
 ## Browser review scope
 
-The existing test report records successful observed Chrome flows on Windows 11. Full keyboard accessibility was manually verified by the project tester, with all keyboard checks passing. Device simulation covered selected viewport sizes; independent browser-engine compatibility and all exact viewport boundaries were not established. The automated and local HTTPS results do not establish production deployment readiness or exhaustive security coverage.
+The existing test report records successful observed Chrome flows on Windows 11. Full keyboard accessibility was manually verified; all keyboard checks passed. Device simulation covered selected viewport sizes; independent browser-engine compatibility and all exact viewport boundaries were not established. The automated and local HTTPS results do not establish production deployment readiness or exhaustive security coverage.
 
 See [System assurance test report](docs/TEST-REPORT.md) for the detailed test scope.
 
