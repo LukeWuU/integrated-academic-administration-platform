@@ -25,7 +25,8 @@ public final class SessionPolicyCheck {
                 "STUDENT", "S0001", "Student", Set.of("profile.read.self"));
         AuthenticatedUser teacher = new AuthenticatedUser(3L, "teacher", "TEACHER",
                 "TEACHER", "T0001", "Teacher", Set.of("system.manage"));
-        check("Idle timeout configuration", SessionPolicy.IDLE_SECONDS == 1800);
+        int idleSeconds = SessionPolicy.IDLE_SECONDS;
+        check("Idle timeout configuration", idleSeconds == 1800);
         check("Absolute timeout configuration", limit == 28800000000000L);
         check("New authenticated session", SessionPolicy.active(start, start));
         check("Last valid nanosecond", SessionPolicy.active(start, start + limit - 1));

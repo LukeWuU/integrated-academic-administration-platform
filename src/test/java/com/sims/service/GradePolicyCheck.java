@@ -2,8 +2,6 @@ package com.sims.service;
 import com.sims.model.AuthenticatedUser;
 import java.util.Set;
 import java.io.*;
-import java.util.zip.*;
-import java.nio.charset.StandardCharsets;
 public final class GradePolicyCheck {
     private static int total,passed;
     private static void check(String label,boolean ok){total++;if(ok)passed++;System.out.println((ok?"[PASS] ":"[FAIL] ")+label);}
