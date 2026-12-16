@@ -4,7 +4,7 @@ The Integrated Academic Administration Platform is a Java web application for ac
 
 ## Demonstration release and verification
 
-**[Download v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo)** — published pre-release.
+**[Download v1.0.0-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo)** — published pre-release.
 
 The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The verification results below apply to the pinned demonstration release. The updated branding requires a new build and regression check before a new release.
 
@@ -42,10 +42,10 @@ Ordered synthetic database data remained unchanged after regression testing. Loc
 
 | Asset | Purpose |
 |---|---|
-| [Source ZIP](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/sims-v1.0.0-demo-source.zip) | Source snapshot |
-| [Application WAR](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/student-information-management-system.war) | Deployable application |
-| [SHA256SUMS.txt](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/SHA256SUMS.txt) | Package integrity manifest |
-| [COMMIT.txt](https://github.com/LukeWuU/student-information-management-system/releases/download/v1.0.0-demo/COMMIT.txt) | Tagged source commit |
+| [Source ZIP](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/sims-v1.0.0-demo-source.zip) | Source snapshot |
+| [Application WAR](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/student-information-management-system.war) | Deployable application |
+| [SHA256SUMS.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/SHA256SUMS.txt) | Package integrity manifest |
+| [COMMIT.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/COMMIT.txt) | Tagged source commit |
 
 All four custom assets were uploaded. GitHub-reported SHA-256 digests for the source ZIP, WAR and commit file match the original local release records. Verify downloaded files against the checksum manifest before use.
 

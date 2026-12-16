@@ -4,7 +4,7 @@
 **Release status:** Published pre-release  
 **Release source commit:** `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
-[Release page](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
+[Release page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
 
 ## Demonstration delivery
 

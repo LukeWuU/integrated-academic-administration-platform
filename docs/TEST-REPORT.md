@@ -67,7 +67,7 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - OWASP dependency vulnerability scan: **PASS** — subsequent scan completed successfully after the earlier NVD update failure.
 - Independent fresh installation: **PASS**.
 - Final user acceptance: **PASS**.
-- Release publication: **PASS**; all four custom assets are uploaded to [v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo).
+- Release publication: **PASS**; all four custom assets are uploaded to [v1.0.0-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo).
 
 These additional acceptance results are separate from the 841 counted automated checks. Retain the detailed scan and installation records with the original verification evidence.
 
