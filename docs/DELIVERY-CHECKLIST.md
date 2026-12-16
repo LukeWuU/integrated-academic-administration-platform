@@ -22,7 +22,7 @@
 | Custom release assets | PASS | Four of four uploaded |
 | Remote asset integrity | PASS (digest comparison) | All four GitHub-reported SHA-256 digests match local records |
 | Release notes | PASS | Published text matches the corrected ASCII repository notes |
-| Previous public Release | RETIRED | Old Release removed; historical tag and source commit retained |
+| Previous public Release and tag | RETIRED | Old Release and tag removed; historical source commit retained |
 | Source and staged secret audit | PARTIAL / REVIEW | Packaging audit completed; independent exhaustive review of all source, history and assets not established |
 | Production deployment | OUT OF SCOPE | Separate readiness and security assessment required |
 
@@ -52,7 +52,7 @@ The original source baseline `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e` recorded
 | Independent fresh installation | PASS |
 | Final user acceptance | PASS |
 
-These checks are separate from the 841 automated checks. The original release tag remains available for source traceability; the previous public Release and its attached files have been removed.
+These checks are separate from the 841 automated checks. The previous public Release, its attached files and its tag have been removed. The [original source commit](https://github.com/LukeWuU/integrated-academic-administration-platform/commit/7a36554c8f3d4bbd1eccec83cf4f40cf907f533e) remains in the main branch history for research traceability.
 
 ## Remaining validation and scope
 
