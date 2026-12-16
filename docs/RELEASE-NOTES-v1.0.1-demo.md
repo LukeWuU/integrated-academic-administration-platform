@@ -1,9 +1,9 @@
 # Integrated Academic Administration Platform v1.0.1-demo
 
 **Release Type:** Demonstration Pre-release  
-**System Assurance:** PASS — 824/824  
-**Local HTTPS Verification:** PASS — 17/17  
-**Combined Automated Checks:** PASS — 841/841
+**System Assurance:** PASS - 824/824  
+**Local HTTPS Verification:** PASS - 17/17  
+**Combined Automated Checks:** PASS - 841/841
 
 ## Core Features
 
@@ -73,8 +73,8 @@ The established demonstration baseline recorded the following successful results
 | Verification | Recorded Result |
 |---|---|
 | Manual keyboard accessibility | PASS |
-| Local performance smoke testing | PASS — 180/180 requests; zero errors |
-| Logical database backup and restoration | PASS — 29/29 tables restored and compared |
+| Local performance smoke testing | PASS - 180/180 requests; zero errors |
+| Logical database backup and restoration | PASS - 29/29 tables restored and compared |
 | OWASP dependency vulnerability scanning | PASS |
 | Independent fresh installation | PASS |
 | Final user acceptance | PASS |
@@ -94,7 +94,7 @@ The application supports local HTTP and HTTPS demonstrations using Apache Tomcat
 | `SHA256SUMS.txt` | SHA-256 integrity verification manifest |
 | `COMMIT.txt` | Exact source commit identifier |
 
-Compare downloaded files with the checksum manifest. GitHub publication and remote asset verification are separate from the completed local package verification.
+Compare downloaded files with the checksum manifest. All four custom release assets have been published. GitHub-reported SHA-256 digests for all four assets match the recorded local hashes.
 
 ## Source Version
 
@@ -120,4 +120,4 @@ The packaged artifacts correspond to this exact tagged source. Subsequent docume
 
 This demonstration release is intended for academic research, educational evaluation, software engineering demonstration and local academic administration with synthetic data. Comprehensive cross-browser compatibility, broader accessibility conformance, production-scale performance and production deployment certification remain outside the established verification scope.
 
-**FINAL LOCAL RELEASE VERIFICATION: PASS — 841/841 automated checks, zero failures.**
+**FINAL LOCAL RELEASE VERIFICATION: PASS - 841/841 automated checks, zero failures.**
