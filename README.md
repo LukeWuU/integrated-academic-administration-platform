@@ -4,9 +4,9 @@ The Integrated Academic Administration Platform is a Java web application for ac
 
 ## Demonstration release and verification
 
-**[GitHub Releases](https://github.com/LukeWuU/integrated-academic-administration-platform/releases)** — `v1.0.1-demo` is the replacement release candidate. The previous public release remains available until the replacement assets are verified.
+**[Download v1.0.1-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.1-demo)** - published demonstration pre-release.
 
-The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The historical verification results below apply to the pinned demonstration release. The renamed platform at commit `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` also passed Maven packaging, all 824 system assurance checks and all 17 local HTTPS checks (841/841, zero failures). The candidate `v1.0.1-demo` is being prepared to replace the previous public release; its publication and asset verification remain separate. See [release notes](docs/RELEASE-NOTES-v1.0.1-demo.md) and [release guide](docs/RELEASE.md).
+The published package is pinned to source commit `6a77505be331b396214f44da207858aa7d052dab`. The final packaged WAR passed all 824 system assurance checks and all 17 local HTTPS checks (841/841, zero failures). All four release assets were uploaded and their GitHub-reported SHA-256 digests match the local package records. The previous public Release has been removed; historical source commits and the original tag are retained for research traceability. Documentation updates on `main` do not change the tagged source or released WAR. See [release notes](docs/RELEASE-NOTES-v1.0.1-demo.md) and [release guide](docs/RELEASE.md).
 
 For compatibility, the Maven artifact ID, WAR filename, local Tomcat context path, Java package namespace, database schema and local credential identifiers retain their existing values. These identifiers are independent of the GitHub repository name.
 
@@ -29,18 +29,25 @@ For compatibility, the Maven artifact ID, WAR filename, local Tomcat context pat
 | System assurance subtotal | 824/824 passed |
 | Separate local HTTPS checks | 17/17 passed |
 | **Combined automated checks** | **841/841 passed; 0 failures** |
-| Manual keyboard accessibility | PASS |
-| Local performance smoke test | 180/180 requests succeeded |
-| Logical database restore | 29/29 tables restored and compared |
-| OWASP dependency vulnerability scan | PASS |
-| Independent fresh installation | PASS |
-| Final user acceptance | PASS |
+| Manual keyboard accessibility (historical baseline) | PASS |
+| Local performance smoke test (historical baseline) | 180/180 requests succeeded |
+| Logical database restore (historical baseline) | 29/29 tables restored and compared |
+| OWASP dependency vulnerability scan (historical baseline) | PASS |
+| Independent fresh installation (historical baseline) | PASS |
+| Final user acceptance (historical baseline) | PASS |
 
 Ordered synthetic database data remained unchanged after regression testing. Local HTTPS verified the trusted TLS handshake, security headers and session-cookie protections. See [test report](docs/TEST-REPORT.md), [browser verification](BROWSER-VERIFICATION.md) and [delivery checklist](docs/DELIVERY-CHECKLIST.md) for evidence and scope.
 
 ### Release downloads
 
-Use the [Releases page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases) to obtain the published package. The replacement version will include `iaap-v1.0.1-demo-source.zip`, `student-information-management-system.war`, `SHA256SUMS.txt` and `COMMIT.txt`. Verify downloaded files against the checksum manifest before use. The previous package's recorded digests remain historical evidence and must not be reused for the new package.
+| Asset | Purpose |
+|---|---|
+| [iaap-v1.0.1-demo-source.zip](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.1-demo/iaap-v1.0.1-demo-source.zip) | Tagged source snapshot |
+| [student-information-management-system.war](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.1-demo/student-information-management-system.war) | Deployable application |
+| [SHA256SUMS.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.1-demo/SHA256SUMS.txt) | SHA-256 manifest |
+| [COMMIT.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.1-demo/COMMIT.txt) | Exact source commit |
+
+All four GitHub-reported digests match the local records. Verify downloaded files against the checksum manifest before installation. See the [delivery checklist](docs/DELIVERY-CHECKLIST.md) for exact hashes and verification scope.
 
 ## Technology and prerequisites
 
@@ -77,7 +84,7 @@ mvn clean package
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\initialize-accounts-auto.ps1
 ```
 
-Supply the existing application database password when requested. Keep generated credentials outside the repository under `%LOCALAPPDATA%\SIMS\Credentials`; Windows-protected credentials must be provisioned separately on each machine. Do not copy credentials, database dumps or real student records into this repository. Do not rerun initialization against an existing database or delete the initialization marker. Independent fresh installation has been completed successfully.
+Supply the existing application database password when requested. Keep generated credentials outside the repository under `%LOCALAPPDATA%\SIMS\Credentials`; Windows-protected credentials must be provisioned separately on each machine. Do not copy credentials, database dumps or real student records into this repository. Do not rerun initialization against an existing database or delete the initialization marker. Independent fresh installation was completed successfully on the historical acceptance baseline.
 
 ## Build and run
 
@@ -162,4 +169,4 @@ Technical references: [architecture](docs/ARCHITECTURE.md), [database](docs/DATA
 
 ## Limitations and security
 
-This is a demonstration application for academic research and evaluation with synthetic data. Observed Chrome workflows and manual keyboard accessibility checks passed. OWASP dependency vulnerability scanning, independent fresh installation and final user acceptance all passed. Comprehensive cross-browser compatibility, exact viewport boundaries, broader accessibility conformance, large-scale performance and production readiness remain outside the confirmed scope. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.
+This is a demonstration application for academic research and evaluation with synthetic data. Observed Chrome workflows, manual keyboard accessibility, OWASP dependency vulnerability scanning, independent fresh installation and final user acceptance passed on the historical acceptance baseline; these were not independently repeated for the final packaged artifact. Comprehensive cross-browser compatibility, exact viewport boundaries, broader accessibility conformance, large-scale performance and production readiness remain outside the confirmed scope. Use synthetic data only; never distribute credentials, private keys, database backups or personal records. No open-source license is assumed; confirm distribution rights before reuse or public redistribution.

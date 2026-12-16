@@ -1,6 +1,6 @@
 # Accepted system assurance results
 
-The original acceptance results below apply to the tagged demonstration release (`v1.0.0-demo`). The renamed platform regression is recorded separately at the end of this report.
+The original acceptance results below apply to the historical demonstration baseline (`v1.0.0-demo`, source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`). The final published demonstration verification is recorded separately at the end of this report.
 
 This report documents the accepted Subset 12 local test results and subsequent release acceptance. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
 
@@ -67,13 +67,13 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 - OWASP dependency vulnerability scan: **PASS** — subsequent scan completed successfully after the earlier NVD update failure.
 - Independent fresh installation: **PASS**.
 - Final user acceptance: **PASS**.
-- Release publication: **PASS**; all four custom assets were uploaded to the original `v1.0.0-demo` release. Original source: [commit 7a36554](https://github.com/LukeWuU/integrated-academic-administration-platform/commit/7a36554c8f3d4bbd1eccec83cf4f40cf907f533e).
+- Release publication: **PASS**; all four custom assets were uploaded to the original `v1.0.0-demo` release. The old public Release was subsequently removed; its tag remains. Original source: [commit 7a36554](https://github.com/LukeWuU/integrated-academic-administration-platform/commit/7a36554c8f3d4bbd1eccec83cf4f40cf907f533e).
 
 These additional acceptance results are separate from the 841 counted automated checks. Retain the detailed scan and installation records with the original verification evidence.
 
 **Overall result: PASS — automated acceptance, manual keyboard accessibility, local HTTPS, dependency scanning, independent fresh installation and final user acceptance passed within the demonstration scope.**
 
-## Renamed platform regression — v1.0.1-demo candidate
+## Application regression before final packaging
 
 Tested source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
 
@@ -88,4 +88,26 @@ Tested source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
 | Login page branding | PASS |
 | HTTPS listener | 127.0.0.1:8443 |
 
-The local HTTPS checker verified the trusted TLS handshake, response headers, cookie attributes and default application isolation. These are new regression results from the supplied local execution output, not a new production certification. Historical performance values, manual checks, dependency scan, restore and independent installation evidence are not represented as newly measured. The subsequent packaging and documentation changes require packaging verification before publication.
+The local HTTPS checker verified the trusted TLS handshake, response headers, cookie attributes and default application isolation. These are new regression results from the supplied local execution output, not a new production certification. Historical performance values, manual checks, dependency scan, restore and independent installation evidence are not represented as newly measured. The subsequent final package was separately verified as recorded below.
+
+## Final published release verification - v1.0.1-demo
+
+Source commit: `6a77505be331b396214f44da207858aa7d052dab`. The final local package was rebuilt from this exact commit, and the built WAR and packaged WAR hashes matched before the HTTPS check.
+
+| Verification | Result |
+|---|---|
+| Maven build and package integrity | PASS |
+| Java policy checks | 234/234 passed |
+| Web integration checks | 590/590 passed |
+| System assurance | 824/824 passed |
+| Ordered synthetic database data | Unchanged after all suites |
+| Final packaged WAR local HTTPS | 17/17 passed |
+| **Combined automated checks** | **841/841 passed; zero failures** |
+| Annotated tag and packaged commit | Match |
+| GitHub publication | PASS - published pre-release |
+| Uploaded custom assets | 4/4 |
+| GitHub-reported SHA-256 versus local records | 4/4 match |
+
+The final HTTPS check verified login availability, CAPTCHA field presence, no-store caching, nosniff, framing denial, referrer policy, CSP presence, HttpOnly/SameSite/Secure cookies, trusted local TLS, HSTS and default application isolation. The final artifact was tested in a loopback-only demonstration runtime. No historical acceptance test is counted again as a new measurement. The remote digest comparison was not an independent re-download.
+
+See [published release](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.1-demo) and [delivery checklist](DELIVERY-CHECKLIST.md) for asset integrity details.

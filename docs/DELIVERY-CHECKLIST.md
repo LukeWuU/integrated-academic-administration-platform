@@ -1,68 +1,65 @@
 # Final delivery checklist
 
-**Delivery:** Integrated Academic Administration Platform — v1.0.0-demo (original SIMS release)  
+**Delivery:** Integrated Academic Administration Platform - v1.0.1-demo  
 **Release status:** Published pre-release  
-**Release source commit:** `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
+**Release source commit:** `6a77505be331b396214f44da207858aa7d052dab`
 
-[Releases page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
+[Release page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.1-demo) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
 
-## Demonstration delivery
+## Final demonstration delivery
 
 | Gate | Status | Evidence |
 |---|---|---|
-| Accepted Subset 12 baseline | PASS | 824/824 automated checks, 0 failures |
-| Source and migration inventory | RECORDED | SQL files, migration notes, generated data dictionary and inventory; fresh installation confirmed separately |
-| Build and regression | PASS | Local build and release packaging completed; assurance 824/824 |
-| Manual keyboard accessibility | PASS | All manual keyboard checks passed |
-| Local performance smoke test | PASS | 180/180 measured requests succeeded |
-| Logical database backup and restore | PASS | 29/29 tables restored and compared |
-| Database regression integrity | PASS | Ordered synthetic data hash unchanged |
-| Local HTTPS smoke test | PASS | 17/17 checks passed; loopback-only listener |
-| Dependency vulnerability review | PASS | OWASP Dependency-Check rerun passed |
-| Fresh installation | PASS | Independent clean-environment installation passed |
-| Source and staged secret audit | PARTIAL / REVIEW | Packaging audit completed; independent manual review of all public source, history and assets not established |
-| Git commit and local package | PASS | Source archive, tested WAR, commit identifier and SHA-256 manifest generated |
-| Remote branch and tag | PASS | Published tag pins the tested commit; subsequent branding and documentation updates on main do not alter the tag |
-| GitHub release | PASS | v1.0.0-demo published as a pre-release |
-| Custom release assets | PASS | Four files uploaded |
-| Remote asset integrity | PASS (digest comparison) | GitHub-reported SHA-256 digests for ZIP, WAR and COMMIT.txt match local records |
-| Final demonstration approval | PASS | Final user acceptance completed |
-| Production deployment | OUT OF SCOPE | Separate readiness and security verification required |
+| Maven build and WAR packaging | PASS | Final package built from the tagged source |
+| Java policy checks | PASS | 234/234 |
+| Web integration checks | PASS | 590/590, including 49 interface checks |
+| System assurance | PASS | 824/824, zero failures |
+| Database regression integrity | PASS | Ordered synthetic data unchanged after all suites |
+| Local HTTPS verification | PASS | Final packaged WAR: 17/17, zero failures |
+| Local package integrity | PASS | Built and packaged WAR SHA-256 matched; source archive, commit and manifest generated |
+| Git tag | PASS | Annotated v1.0.1-demo resolves to the exact packaged commit |
+| GitHub publication | PASS | Published demonstration pre-release |
+| Custom release assets | PASS | Four of four uploaded |
+| Remote asset integrity | PASS (digest comparison) | All four GitHub-reported SHA-256 digests match local records |
+| Release notes | PASS | Published text matches the corrected ASCII repository notes |
+| Previous public Release | RETIRED | Old Release removed; historical tag and source commit retained |
+| Source and staged secret audit | PARTIAL / REVIEW | Packaging audit completed; independent exhaustive review of all source, history and assets not established |
+| Production deployment | OUT OF SCOPE | Separate readiness and security assessment required |
 
-**Automated acceptance result: 841/841 passed, 0 failures (824 system assurance + 17 local HTTPS).** Manual keyboard verification, the performance requests and database restore are separate and not added to this count.
+**Final automated acceptance: 841/841 passed, zero failures (824 system assurance + 17 local HTTPS).**
 
-**Final user acceptance: PASS.** Dependency scanning and independent installation also passed. Retain the detailed scan and installation records with the original verification evidence.
+## Published release assets
 
-## Historical release assets
-
-| File | Size (bytes) | SHA-256 verification |
+| File | Size (bytes) | SHA-256 |
 |---|---:|---|
-| `sims-v1.0.0-demo-source.zip` | 291122 | Matches original local record |
-| `student-information-management-system.war` | 4547773 | Matches original local record |
-| `COMMIT.txt` | 42 | Matches original local record |
-| `SHA256SUMS.txt` | 282 | Uploaded; GitHub digest recorded |
+| `iaap-v1.0.1-demo-source.zip` | 296945 | `6964a3e01403bd772ea0e83e00cdadd0be7dd9bb05c23920bd78f3e5585dde93` |
+| `student-information-management-system.war` | 4547918 | `546c3436efbd6ac53dbf8de954f33eef93ec765b185fdb73b9c6363546bd28f9` |
+| `SHA256SUMS.txt` | 282 | `56ed8baa7aee17723259f65bb5a182aca9329ac3b0576b4a8420297e709bcfdc` |
+| `COMMIT.txt` | 42 | `1f1a5497796f45894628a1961e9991c1d38f5139de1118728ba24a43f4847823` |
 
-Remote verification used GitHub-reported digests rather than an independent re-download and hash computation. Downloaders should verify files using the checksum manifest.
+Remote integrity verification used GitHub-reported digests compared with the supplied local SHA-256 records, not an independent re-download and hash computation. Downloaders should verify the files using the checksum manifest.
+
+## Historical acceptance evidence
+
+The original source baseline `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e` recorded the following successful checks. These are retained for research traceability, not claimed as independently repeated on the final packaged artifact.
+
+| Gate | Historical result |
+|---|---|
+| Manual keyboard accessibility | PASS |
+| Local performance smoke test | PASS - 180/180 measured requests |
+| Logical database backup and restoration | PASS - 29/29 tables restored and compared |
+| OWASP dependency vulnerability scan | PASS |
+| Independent fresh installation | PASS |
+| Final user acceptance | PASS |
+
+These checks are separate from the 841 automated checks. The original release tag remains available for source traceability; the previous public Release and its attached files have been removed.
 
 ## Remaining validation and scope
 
-- Retain the successful dependency scan report privately and review relevant platform advisories before external deployment.
-- Retain independent fresh-installation evidence; verify comprehensive browser compatibility, precise viewport boundaries and broader accessibility conformance as needed.
-- Confirm distribution rights and review public source/history/assets for sensitive data; never publish credentials, private keys, raw logs, actual student records or private database backups.
-- Keep demonstration delivery separate from production readiness. Use a new reviewed release and matching checksums if the application artifacts change.
+- Retain original and final test records, package hashes, scan and installation evidence privately.
+- Confirm distribution rights and review public source, history and assets for sensitive data.
+- Never publish credentials, private keys, raw logs, actual student records or private database backups.
+- Comprehensive browser compatibility, precise viewport boundaries, broader accessibility conformance, production-scale performance and production deployment certification remain separate scopes.
+- Keep the published tag and artifacts fixed. Any future application changes require a new reviewed package and corresponding verification.
 
-The published tag and release files remain fixed to the tested source commit. Branding and documentation updates on `main` are not included in the original release source ZIP.
-
-## Renamed platform — v1.0.1-demo candidate
-
-| Gate | Status |
-|---|---|
-| Renamed repository and interface branding | PASS |
-| Maven build at `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` | PASS |
-| System assurance regression | 824/824 PASS |
-| Local HTTPS regression | 17/17 PASS |
-| Combined automated regression | 841/841 PASS |
-| Versioned package, new tag and publication | PENDING |
-| New release asset checksum verification | PENDING |
-
-The original release remains unchanged until the replacement is published and its four assets are verified. Preserve a private copy of the original package before retiring that public release. See [candidate release notes](RELEASE-NOTES-v1.0.1-demo.md) and [release guide](RELEASE.md).
+See [release notes](RELEASE-NOTES-v1.0.1-demo.md) and [release guide](RELEASE.md).

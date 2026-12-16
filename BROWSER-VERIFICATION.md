@@ -4,7 +4,7 @@
 
 Tested source commit: `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
-These results apply to the original tagged demonstration release. Subsequent platform branding on `main` is not included in the tested artifact.
+These results apply to the historical tagged demonstration baseline. The final published package verification is recorded below.
 
 | Verification suite | Total | Passed | Failed |
 |---|---:|---:|---:|
@@ -32,7 +32,7 @@ See [System assurance test report](docs/TEST-REPORT.md) for the detailed test sc
 **RELEASE HTTP CHECK: PASS — 17/17**  
 **MANUAL KEYBOARD ACCESSIBILITY: PASS**
 
-## Renamed platform regression
+## Application regression before final packaging
 
 Source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
 
@@ -43,3 +43,18 @@ Source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
 - Combined automated regression: **841/841 PASS; 0 failures**.
 
 This regression is separate from the historical manual keyboard and cross-browser review scope above.
+
+## Final published package verification
+
+Release: [v1.0.1-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.1-demo). Source commit: `6a77505be331b396214f44da207858aa7d052dab`.
+
+| Verification | Result |
+|---|---|
+| System assurance | 824/824 PASS |
+| Web integration (included above) | 590/590 PASS |
+| Automated interface checks (included in web integration) | 49/49 PASS |
+| Final packaged WAR local HTTPS | 17/17 PASS |
+| Combined automated checks | 841/841 PASS; zero failures |
+| Package WAR hash versus built WAR | Match |
+
+The final HTTPS verification confirmed the login response, CAPTCHA field, trusted local TLS handshake, security headers, session cookie protections and default application isolation. Historical manual keyboard and browser checks remain recorded above and are not claimed as a new manual review of the final artifact.
