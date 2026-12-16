@@ -1,5 +1,7 @@
 # Accepted system assurance results
 
+The results below apply to the original tagged demonstration release (`v1.0.0-demo`), not a new test execution of the renamed platform on `main`.
+
 This report documents the accepted Subset 12 local test results and subsequent release acceptance. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
 
 | Independent policy suite | Passed / Total |

@@ -1,12 +1,14 @@
-# Student Information Management System (SIMS)
+# Integrated Academic Administration Platform
 
-SIMS is a Java web application for academic administration. It provides role-based access for administrators, teachers and students to manage or view student profiles, grades, courses, textbooks, classes, dormitories, academic status, tuition, scholarships and moral education records. The repository is intended for development and evaluation with synthetic data.
+The Integrated Academic Administration Platform is a Java web application for academic administration. It provides role-based access for administrators, teachers and students to manage or view student profiles, grades, courses, textbooks, classes, dormitories, academic status, tuition, scholarships and moral education records. The repository is intended for development and evaluation with synthetic data.
 
 ## Demonstration release and verification
 
 **[Download v1.0.0-demo](https://github.com/LukeWuU/student-information-management-system/releases/tag/v1.0.0-demo)** — published pre-release.
 
-The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. Subsequent documentation updates on `main` do not change the tagged source or packaged WAR.
+The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The verification results below apply to the pinned demonstration release. The updated branding requires a new build and regression check before a new release.
+
+For compatibility, the Maven artifact ID, WAR filename, local Tomcat context path, Java package namespace, database schema and local credential identifiers retain their existing values. These identifiers are independent of the GitHub repository name.
 
 ### Key features
 

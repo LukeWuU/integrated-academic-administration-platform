@@ -4,11 +4,11 @@
 <c:set var="errorCode" value="${requestScope['javax.servlet.error.status_code']}"/>
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Request Error | Student Information Management System</title>
+<title>Request Error | Integrated Academic Administration Platform</title>
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
 </head><body><main class="login-shell" id="application-error-page">
-<header class="system-banner"><h1>Student Information Management System</h1></header>
+<header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header>
 <section class="error-page-content"><h2 id="error-status">HTTP <c:out value="${errorCode}"/></h2>
 <c:choose>
 <c:when test="${errorCode eq 400}"><h3>Invalid request</h3><p>Check the submitted information and try again.</p></c:when>

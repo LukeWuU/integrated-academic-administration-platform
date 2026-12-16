@@ -58,7 +58,7 @@
     </section>
 
     <footer class="status-footer">
-        Student Information Management System
+        Integrated Academic Administration Platform
     </footer>
 
 </main>

@@ -5,13 +5,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>User Login | Student Information Management System</title>
+    <title>User Login | Integrated Academic Administration Platform</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
 </head>
 <body>
 <main class="login-shell">
-    <header class="system-banner"><h1>Student Information Management System</h1></header>
+    <header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header>
     <section class="login-panel" id="login-panel">
         <h2 class="section-title">User Login</h2>
         <form method="post" action="${pageContext.request.contextPath}/login" class="login-form">

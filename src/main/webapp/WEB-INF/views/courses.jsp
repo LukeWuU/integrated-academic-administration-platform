@@ -1,9 +1,9 @@
 <%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" session="false" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Course Information | Student Information Management System</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Course Information | Integrated Academic Administration Platform</title>
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/management.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/students.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/courses.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
-</head><body><main class="dashboard-shell" id="course-panel"><header class="system-banner"><h1>Student Information Management System</h1></header><div class="workspace"><c:set var="activeNavigation" value="courses"/><%@ include file="fragments/navigation.jspf" %>
+</head><body><main class="dashboard-shell" id="course-panel"><header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header><div class="workspace"><c:set var="activeNavigation" value="courses"/><%@ include file="fragments/navigation.jspf" %>
 <section class="main-panel"><h2 class="section-title">Current Location: Course Information</h2><div class="welcome-content management-content student-content"><h3>Course Information</h3>
 <c:if test="${not empty courseNotice}"><p id="course-success" class="notice"><c:out value="${courseNotice}"/></p></c:if>
 <p>Search courses, teaching assignments and textbooks. Course selections are recorded separately from class attendance.</p>

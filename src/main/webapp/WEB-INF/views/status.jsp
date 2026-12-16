@@ -1,9 +1,9 @@
 <%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" session="false" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Academic Status | Student Information Management System</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Academic Status | Integrated Academic Administration Platform</title>
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/management.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/students.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/status.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
-</head><body><main class="dashboard-shell" id="status-panel"><header class="system-banner"><h1>Student Information Management System</h1></header><div class="workspace"><c:set var="activeNavigation" value="status"/><%@ include file="fragments/navigation.jspf" %>
+</head><body><main class="dashboard-shell" id="status-panel"><header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header><div class="workspace"><c:set var="activeNavigation" value="status"/><%@ include file="fragments/navigation.jspf" %>
 <section class="main-panel"><h2 class="section-title">Current Location: Academic Status</h2><div class="welcome-content management-content student-content status-content">
 <h3>Academic Status</h3>
 <p>Search student registration, academic records and authorized finance information. Academic and financial permissions are checked separately.</p>

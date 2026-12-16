@@ -1,9 +1,9 @@
 <%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" session="false" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dormitory Information | Student Information Management System</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dormitory Information | Integrated Academic Administration Platform</title>
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/management.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/students.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/dormitories.css"><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
-</head><body><main class="dashboard-shell" id="dormitory-panel"><header class="system-banner"><h1>Student Information Management System</h1></header><div class="workspace"><c:set var="activeNavigation" value="dormitories"/><%@ include file="fragments/navigation.jspf" %>
+</head><body><main class="dashboard-shell" id="dormitory-panel"><header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header><div class="workspace"><c:set var="activeNavigation" value="dormitories"/><%@ include file="fragments/navigation.jspf" %>
 <section class="main-panel"><h2 class="section-title">Current Location: Dormitory Information</h2><div class="welcome-content management-content student-content">
 <h3>Dormitory Information</h3>
 <c:if test="${not empty dormitoryNotice}"><p class="notice" id="dormitory-success"><c:out value="${dormitoryNotice}"/></p></c:if>

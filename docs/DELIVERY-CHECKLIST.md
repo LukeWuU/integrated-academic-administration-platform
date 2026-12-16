@@ -1,6 +1,6 @@
 # Final delivery checklist
 
-**Delivery:** Student Information Management System (SIMS) v1.0.0-demo  
+**Delivery:** Integrated Academic Administration Platform — v1.0.0-demo (original SIMS release)  
 **Release status:** Published pre-release  
 **Release source commit:** `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
@@ -22,7 +22,7 @@
 | Fresh installation | PASS | Independent clean-environment installation passed |
 | Source and staged secret audit | PARTIAL / REVIEW | Packaging audit completed; independent manual review of all public source, history and assets not established |
 | Git commit and local package | PASS | Source archive, tested WAR, commit identifier and SHA-256 manifest generated |
-| Remote branch and tag | PASS | Published tag pins the tested commit; subsequent main updates are documentation |
+| Remote branch and tag | PASS | Published tag pins the tested commit; subsequent branding and documentation updates on main do not alter the tag |
 | GitHub release | PASS | v1.0.0-demo published as a pre-release |
 | Custom release assets | PASS | Four files uploaded |
 | Remote asset integrity | PASS (digest comparison) | GitHub-reported SHA-256 digests for ZIP, WAR and COMMIT.txt match local records |
@@ -51,4 +51,4 @@ Remote verification used GitHub-reported digests rather than an independent re-d
 - Confirm distribution rights and review public source/history/assets for sensitive data; never publish credentials, private keys, raw logs, actual student records or private database backups.
 - Keep demonstration delivery separate from production readiness. Use a new reviewed release and matching checksums if the application artifacts change.
 
-The published tag and release files remain fixed to the tested source commit. Documentation updates on `main` are not included in the original release source ZIP.
+The published tag and release files remain fixed to the tested source commit. Branding and documentation updates on `main` are not included in the original release source ZIP.

@@ -30,7 +30,7 @@ public class HealthCheckServlet extends HttpServlet {
 
         request.setAttribute(
                 "applicationName",
-                "Student Information Management System");
+                "Integrated Academic Administration Platform");
 
         request.setAttribute("applicationVersion", "1.0.0-SNAPSHOT");
         request.setAttribute("applicationStatus", "OPERATIONAL");

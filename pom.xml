@@ -11,7 +11,7 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>war</packaging>
 
-    <name>Student Information Management System</name>
+    <name>Integrated Academic Administration Platform</name>
 
     <description>
         A web-based information management system for academic administration,

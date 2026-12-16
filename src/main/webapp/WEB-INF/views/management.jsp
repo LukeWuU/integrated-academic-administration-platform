@@ -4,13 +4,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>System Management | Student Information Management System</title>
+<title>System Management | Integrated Academic Administration Platform</title>
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/management.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
 </head>
 <body><main class="dashboard-shell" id="management-panel">
-<header class="system-banner"><h1>Student Information Management System</h1></header>
+<header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header>
 <div class="workspace"><c:set var="activeNavigation" value="${managementPage}"/><%@ include file="fragments/navigation.jspf" %><section class="main-panel">
 <h2 class="section-title">Current Location: <c:choose><c:when test="${managementPage eq 'accounts'}">User Accounts</c:when><c:when test="${managementPage eq 'roles'}">Roles and Permissions</c:when><c:otherwise>Change Password</c:otherwise></c:choose></h2>
 <div class="welcome-content management-content">

@@ -5,13 +5,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>System Home | Student Information Management System</title>
+    <title>System Home | Integrated Academic Administration Platform</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/system.css">
 <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/interface.css">
 </head>
 <body>
 <main class="dashboard-shell" id="dashboard-panel">
-    <header class="system-banner"><h1>Student Information Management System</h1></header>
+    <header class="system-banner"><h1>Integrated Academic Administration Platform</h1></header>
     <div class="workspace">
         <c:set var="activeNavigation" value="${systemOverview ? 'system' : 'home'}"/><%@ include file="fragments/navigation.jspf" %>
         <section class="main-panel">

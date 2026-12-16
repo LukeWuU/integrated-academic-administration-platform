@@ -4,6 +4,8 @@
 
 Tested source commit: `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
+These results apply to the original tagged demonstration release. Subsequent platform branding on `main` is not included in the tested artifact.
+
 | Verification suite | Total | Passed | Failed |
 |---|---:|---:|---:|
 | Java policy checks | 234 | 234 | 0 |
