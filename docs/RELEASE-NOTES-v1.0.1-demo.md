@@ -41,7 +41,7 @@ Verify the packaged commit against the release tag and compare downloaded files 
 - [System test report](https://github.com/LukeWuU/integrated-academic-administration-platform/blob/main/docs/TEST-REPORT.md)
 - [Deployment guide](https://github.com/LukeWuU/integrated-academic-administration-platform/blob/main/docs/DEPLOYMENT.md)
 - [Delivery checklist](https://github.com/LukeWuU/integrated-academic-administration-platform/blob/main/docs/DELIVERY-CHECKLIST.md)
-- [Original v1.0.0-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo)
+- [Original experimental source commit](https://github.com/LukeWuU/integrated-academic-administration-platform/commit/7a36554c8f3d4bbd1eccec83cf4f40cf907f533e)
 
 ## Scope
 

@@ -4,9 +4,9 @@ The Integrated Academic Administration Platform is a Java web application for ac
 
 ## Demonstration release and verification
 
-**[Download v1.0.0-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo)** — published pre-release.
+**[GitHub Releases](https://github.com/LukeWuU/integrated-academic-administration-platform/releases)** — `v1.0.1-demo` is the replacement release candidate. The previous public release remains available until the replacement assets are verified.
 
-The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The historical verification results below apply to the pinned demonstration release. The renamed platform at commit `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` also passed Maven packaging, all 824 system assurance checks and all 17 local HTTPS checks (841/841, zero failures). The candidate `v1.0.1-demo` is being prepared; its publication and asset verification remain separate. See [release notes](docs/RELEASE-NOTES-v1.0.1-demo.md) and [release guide](docs/RELEASE.md).
+The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The historical verification results below apply to the pinned demonstration release. The renamed platform at commit `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` also passed Maven packaging, all 824 system assurance checks and all 17 local HTTPS checks (841/841, zero failures). The candidate `v1.0.1-demo` is being prepared to replace the previous public release; its publication and asset verification remain separate. See [release notes](docs/RELEASE-NOTES-v1.0.1-demo.md) and [release guide](docs/RELEASE.md).
 
 For compatibility, the Maven artifact ID, WAR filename, local Tomcat context path, Java package namespace, database schema and local credential identifiers retain their existing values. These identifiers are independent of the GitHub repository name.
 
@@ -40,14 +40,7 @@ Ordered synthetic database data remained unchanged after regression testing. Loc
 
 ### Release downloads
 
-| Asset | Purpose |
-|---|---|
-| [Source ZIP](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/sims-v1.0.0-demo-source.zip) | Source snapshot |
-| [Application WAR](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/student-information-management-system.war) | Deployable application |
-| [SHA256SUMS.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/SHA256SUMS.txt) | Package integrity manifest |
-| [COMMIT.txt](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/download/v1.0.0-demo/COMMIT.txt) | Tagged source commit |
-
-All four custom assets were uploaded. GitHub-reported SHA-256 digests for the source ZIP, WAR and commit file match the original local release records. Verify downloaded files against the checksum manifest before use.
+Use the [Releases page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases) to obtain the published package. The replacement version will include `iaap-v1.0.1-demo-source.zip`, `student-information-management-system.war`, `SHA256SUMS.txt` and `COMMIT.txt`. Verify downloaded files against the checksum manifest before use. The previous package's recorded digests remain historical evidence and must not be reused for the new package.
 
 ## Technology and prerequisites
 

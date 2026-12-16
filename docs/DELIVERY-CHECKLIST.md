@@ -4,7 +4,7 @@
 **Release status:** Published pre-release  
 **Release source commit:** `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`
 
-[Release page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
+[Releases page](https://github.com/LukeWuU/integrated-academic-administration-platform/releases) | [Test report](TEST-REPORT.md) | [Browser verification](../BROWSER-VERIFICATION.md)
 
 ## Demonstration delivery
 
@@ -33,7 +33,7 @@
 
 **Final user acceptance: PASS.** Dependency scanning and independent installation also passed. Retain the detailed scan and installation records with the original verification evidence.
 
-## Published release assets
+## Historical release assets
 
 | File | Size (bytes) | SHA-256 verification |
 |---|---:|---|
@@ -65,4 +65,4 @@ The published tag and release files remain fixed to the tested source commit. Br
 | Versioned package, new tag and publication | PENDING |
 | New release asset checksum verification | PENDING |
 
-The original release and its assets remain unchanged. See [candidate release notes](RELEASE-NOTES-v1.0.1-demo.md) and [release guide](RELEASE.md).
+The original release remains unchanged until the replacement is published and its four assets are verified. Preserve a private copy of the original package before retiring that public release. See [candidate release notes](RELEASE-NOTES-v1.0.1-demo.md) and [release guide](RELEASE.md).
