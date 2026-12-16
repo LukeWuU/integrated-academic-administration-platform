@@ -52,3 +52,17 @@ Remote verification used GitHub-reported digests rather than an independent re-d
 - Keep demonstration delivery separate from production readiness. Use a new reviewed release and matching checksums if the application artifacts change.
 
 The published tag and release files remain fixed to the tested source commit. Branding and documentation updates on `main` are not included in the original release source ZIP.
+
+## Renamed platform — v1.0.1-demo candidate
+
+| Gate | Status |
+|---|---|
+| Renamed repository and interface branding | PASS |
+| Maven build at `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` | PASS |
+| System assurance regression | 824/824 PASS |
+| Local HTTPS regression | 17/17 PASS |
+| Combined automated regression | 841/841 PASS |
+| Versioned package, new tag and publication | PENDING |
+| New release asset checksum verification | PENDING |
+
+The original release and its assets remain unchanged. See [candidate release notes](RELEASE-NOTES-v1.0.1-demo.md) and [release guide](RELEASE.md).

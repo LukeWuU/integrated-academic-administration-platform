@@ -1,6 +1,6 @@
 # Accepted system assurance results
 
-The results below apply to the original tagged demonstration release (`v1.0.0-demo`), not a new test execution of the renamed platform on `main`.
+The original acceptance results below apply to the tagged demonstration release (`v1.0.0-demo`). The renamed platform regression is recorded separately at the end of this report.
 
 This report documents the accepted Subset 12 local test results and subsequent release acceptance. Preserve the original evidence privately. Re-run the checks after changes to the release source or dependencies.
 
@@ -72,3 +72,20 @@ Targets were 3000/5000/10000 ms P95. All met; 180/180 measured requests succeede
 These additional acceptance results are separate from the 841 counted automated checks. Retain the detailed scan and installation records with the original verification evidence.
 
 **Overall result: PASS — automated acceptance, manual keyboard accessibility, local HTTPS, dependency scanning, independent fresh installation and final user acceptance passed within the demonstration scope.**
+
+## Renamed platform regression — v1.0.1-demo candidate
+
+Tested source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
+
+| Verification | Result |
+|---|---|
+| Maven clean package | PASS; 37 application and 15 test sources compiled |
+| Java policy checks | 234/234 passed |
+| Web integration checks | 590/590 passed |
+| System assurance | 824/824 passed |
+| Local HTTPS | 17/17 passed |
+| **Combined automated checks** | **841/841 passed; 0 failures** |
+| Login page branding | PASS |
+| HTTPS listener | 127.0.0.1:8443 |
+
+The local HTTPS checker verified the trusted TLS handshake, response headers, cookie attributes and default application isolation. These are new regression results from the supplied local execution output, not a new production certification. Historical performance values, manual checks, dependency scan, restore and independent installation evidence are not represented as newly measured. The subsequent packaging and documentation changes require packaging verification before publication.

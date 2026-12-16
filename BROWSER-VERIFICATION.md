@@ -31,3 +31,15 @@ See [System assurance test report](docs/TEST-REPORT.md) for the detailed test sc
 **SYSTEM ASSURANCE: PASS — 824/824**  
 **RELEASE HTTP CHECK: PASS — 17/17**  
 **MANUAL KEYBOARD ACCESSIBILITY: PASS**
+
+## Renamed platform regression
+
+Source commit: `ca56dc8bcff2a20701fdb29578c20d5acdb9a566`.
+
+- New login-page branding: PASS.
+- System assurance: 824/824 PASS.
+- Local HTTPS verification: 17/17 PASS.
+- HTTPS listener: 127.0.0.1:8443.
+- Combined automated regression: **841/841 PASS; 0 failures**.
+
+This regression is separate from the historical manual keyboard and cross-browser review scope above.

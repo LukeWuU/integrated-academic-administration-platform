@@ -6,7 +6,7 @@ The Integrated Academic Administration Platform is a Java web application for ac
 
 **[Download v1.0.0-demo](https://github.com/LukeWuU/integrated-academic-administration-platform/releases/tag/v1.0.0-demo)** — published pre-release.
 
-The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The verification results below apply to the pinned demonstration release. The updated branding requires a new build and regression check before a new release.
+The demonstration package is pinned to source commit `7a36554c8f3d4bbd1eccec83cf4f40cf907f533e`. The platform was previously released as SIMS. Subsequent branding and documentation updates on `main` do not change the tagged source or packaged WAR. The historical verification results below apply to the pinned demonstration release. The renamed platform at commit `ca56dc8bcff2a20701fdb29578c20d5acdb9a566` also passed Maven packaging, all 824 system assurance checks and all 17 local HTTPS checks (841/841, zero failures). The candidate `v1.0.1-demo` is being prepared; its publication and asset verification remain separate. See [release notes](docs/RELEASE-NOTES-v1.0.1-demo.md) and [release guide](docs/RELEASE.md).
 
 For compatibility, the Maven artifact ID, WAR filename, local Tomcat context path, Java package namespace, database schema and local credential identifiers retain their existing values. These identifiers are independent of the GitHub repository name.
 

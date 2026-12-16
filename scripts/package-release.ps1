@@ -1,5 +1,10 @@
 [CmdletBinding()]
-param([switch]$Reviewed, [switch]$SyntheticDatabaseConfirmed)
+param(
+    [switch]$Reviewed,
+    [switch]$SyntheticDatabaseConfirmed,
+    [ValidatePattern('\Av[0-9]+\.[0-9]+\.[0-9]+-demo\z')]
+    [string]$Version = 'v1.0.1-demo'
+)
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent $PSScriptRoot
 if (-not $SyntheticDatabaseConfirmed) { throw 'Confirm this is the isolated synthetic local database before running mutating tests.' }
@@ -28,15 +33,16 @@ try {
     if ((Get-FileHash -LiteralPath $War -Algorithm SHA256).Hash -cne $TestedHash) { throw 'Tested WAR changed.' }
     $Status = @(git status --porcelain)
     if ($LASTEXITCODE -ne 0 -or $Status.Count -ne 0) { throw 'Build or test changed the working tree.' }
-    $Out = Join-Path $env:LOCALAPPDATA ('SIMS\Releases\v1.0.0-demo-' + $Commit.Substring(0,12) + '-' + [guid]::NewGuid().ToString('N').Substring(0,8))
+    $Out = Join-Path $env:LOCALAPPDATA ('SIMS\Releases\' + $Version + '-' + $Commit.Substring(0,12) + '-' + [guid]::NewGuid().ToString('N').Substring(0,8))
     $null = New-Item -ItemType Directory -Path $Out -Force
-    $Source = Join-Path $Out 'sims-v1.0.0-demo-source.zip'
+    $SourceName = 'iaap-' + $Version + '-source.zip'
+    $Source = Join-Path $Out $SourceName
     & git archive --format=zip "--output=$Source" $Commit
     if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $Source)) { throw 'Source archive creation failed.' }
     Copy-Item -LiteralPath $War -Destination (Join-Path $Out 'student-information-management-system.war')
     if ((Get-FileHash -LiteralPath (Join-Path $Out 'student-information-management-system.war')).Hash -cne $TestedHash) { throw 'Packaged WAR does not match tested WAR.' }
     $Commit | Set-Content -LiteralPath (Join-Path $Out 'COMMIT.txt') -Encoding ASCII
-    $Files = @('sims-v1.0.0-demo-source.zip','student-information-management-system.war','COMMIT.txt')
+    $Files = @($SourceName,'student-information-management-system.war','COMMIT.txt')
     $Files | ForEach-Object { $Hash = Get-FileHash -LiteralPath (Join-Path $Out $_) -Algorithm SHA256; "$($Hash.Hash.ToLowerInvariant())  $_" } | Set-Content -LiteralPath (Join-Path $Out 'SHA256SUMS.txt') -Encoding ASCII
     Get-Content -LiteralPath (Join-Path $Out 'SHA256SUMS.txt')
     Write-Host "Release directory: $Out"
